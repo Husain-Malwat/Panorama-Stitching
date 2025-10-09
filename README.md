@@ -1,8 +1,8 @@
-# ES666 Assignment 3: Panoramic Image Stitching
+# Panoramic Image Stitching
 
 ## Overview
 
-This project implements a comprehensive panoramic image stitching pipeline from scratch using computer vision techniques. The system can automatically stitch multiple overlapping images to create seamless panoramas using feature detection, homography estimation, RANSAC, image warping, and multi-band blending.
+This project implements a panoramic image stitching pipeline from scratch using computer vision techniques. The system can automatically stitch multiple overlapping images to create seamless panoramas using feature detection, homography estimation, RANSAC, image warping, and multi-band blending.
 
 ## Repository Structure
 

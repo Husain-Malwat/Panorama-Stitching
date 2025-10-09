@@ -173,7 +173,7 @@ class ImageBlenderWithPyramids():
 class PanaromaStitcher:
     """Stitches images together to create a panaroma."""
 
-    def __init__(self,  shape=(600, 400), threshold = 2, trials = 3000, offset=(2300, 800)):
+    def __init__(self,  shape=(600, 400), threshold = 2, trials = 10000, offset=(2300, 800)):
         self.shape = shape
         self.threshold = threshold
         self.trials = trials
